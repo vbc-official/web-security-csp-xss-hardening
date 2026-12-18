@@ -1,0 +1,17 @@
+{
+  "name": "web-security-csp-xss-hardening",
+  "displayName": "Content Security Policy, Trusted Types, and DOM XSS Prevention (Gia cố Content Security Policy, Trusted Types và Phòng chống DOM XSS)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-security-csp-xss-hardening",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Content Security Policy, Trusted Types, and DOM XSS Prevention | Gia cố Content Security Policy, Trusted Types và Phòng chống DOM XSS - Bảo vệ ứng dụng web trước tấn công XSS và chèn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-security-csp-xss-hardening (Gia cố Content Security Policy, Trusted Types và Phòng chống DOM XSS) to my current task",
+    "Validate inputs and checklist for web-security-csp-xss-hardening"
+  ]
+}
